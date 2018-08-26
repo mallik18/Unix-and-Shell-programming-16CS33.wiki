@@ -23,3 +23,11 @@ OPTIONS
        -d     Decompress the given executables instead of compressing them.
 
 ![output](https://github.com/mallik18/Unix-and-Shell-programming-16CS33/blob/master/mallu_assmt.png)
+About Output:
+1.Created a C-program named hello and saved it as hello.c using gedit editor.
+
+2.Check whether the file hello.c has created a executable file using a.out.
+
+3.Use gzexe a.out command.
+
+4.It shows the percentage of how much the file has been uncompressed.
