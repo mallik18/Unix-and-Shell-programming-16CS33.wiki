@@ -1,4 +1,4 @@
-Welcome to the Unix-and-Shell-programming-16CS33 wiki!
+![output](https://github.com/mallik18/Unix-and-Shell-programming-16CS33/blob/master/mallu_assmt.png)Welcome to the Unix-and-Shell-programming-16CS33 wiki!
 Command:
 NAME                                                                                  
        gzexe - compress executable files in place                                     
